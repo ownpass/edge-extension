@@ -6,6 +6,10 @@ All notable changes to the OwnPass Edge extension are listed here. The format is
 
 ## [Unreleased]
 
+### Fixed
+
+- A long field, such as an SSH key, no longer has large empty spaces around it.
+
 ## [0.2.0] - 2026-12-23
 
 ### Added
